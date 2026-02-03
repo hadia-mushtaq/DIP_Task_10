@@ -1,5 +1,6 @@
 Task 10:Image Segmentation Using Thresholding and Clustering Techniques
-Detailed Work Performed 1. Image Loading 
+Detailed Work Performed 
+1. Image Loading 
 
 First, a sample image was loaded using OpenCV.
 
